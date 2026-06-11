@@ -27,3 +27,6 @@ captures/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Firebase configuration
+google-services.json

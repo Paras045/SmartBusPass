@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <!-- DecoratedBarcodeView is the wrapper for the camera preview -->
+    <com.journeyapps.barcodescanner.DecoratedBarcodeView
+        android:id="@+id/zxing_barcode_scanner"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ── Viewfinder Mask Overlay ────────────────────────────────────── -->
+    <!-- Top overlay -->
+    <View
+        android:id="@+id/overlay_top"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#B3000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/viewfinder_frame" />
+
+    <!-- Bottom overlay -->
+    <View
+        android:id="@+id/overlay_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#B3000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewfinder_frame" />
+
+    <!-- Left overlay -->
+    <View
+        android:id="@+id/overlay_left"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#B3000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/viewfinder_frame"
+        app:layout_constraintTop_toTopOf="@id/viewfinder_frame"
+        app:layout_constraintBottom_toBottomOf="@id/viewfinder_frame" />
+
+    <!-- Right overlay -->
+    <View
+        android:id="@+id/overlay_right"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#B3000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/viewfinder_frame"
+        app:layout_constraintTop_toTopOf="@id/viewfinder_frame"
+        app:layout_constraintBottom_toBottomOf="@id/viewfinder_frame" />
+
+    <!-- Viewfinder Frame Window -->
+    <View
+        android:id="@+id/viewfinder_frame"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:background="@drawable/bg_scanner_viewfinder"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Animated Scanning Laser Line -->
+    <View
+        android:id="@+id/scanner_laser"
+        android:layout_width="250dp"
+        android:layout_height="3.5dp"
+        android:background="@color/primary"
+        app:layout_constraintLeft_toLeftOf="@id/viewfinder_frame"
+        app:layout_constraintRight_toRightOf="@id/viewfinder_frame"
+        app:layout_constraintTop_toTopOf="@id/viewfinder_frame"
+        app:layout_constraintBottom_toBottomOf="@id/viewfinder_frame"/>
+
+    <!-- Close Button -->
+    <ImageButton
+        android:id="@+id/btn_close_scanner"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="24dp"
+        android:background="@drawable/bg_circle_glass"
+        android:src="@drawable/ic_close"
+        android:contentDescription="Close Scanner"
+        app:tint="@color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Flashlight/Torch Toggle Button -->
+    <ImageButton
+        android:id="@+id/btn_flashlight"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="24dp"
+        android:background="@drawable/bg_circle_glass"
+        android:src="@drawable/ic_flash_off"
+        android:contentDescription="Toggle Flashlight"
+        app:tint="@color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Scanner Instruction Text Overlay -->
+    <TextView
+        android:id="@+id/tv_scanner_instructions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="28dp"
+        android:text="Align student pass QR code within the frame"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.01"
+        app:layout_constraintTop_toBottomOf="@id/viewfinder_frame"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

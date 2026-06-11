@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Info -->
+    <string name="app_name">SmartBusPass</string>
+    <string name="app_tagline">Your Smart City Transit Companion</string>
+
+    <!-- ── Onboarding ─────────────────────────────────────────────────────── -->
+    <string name="onboarding_title_1">Smart Digital Pass</string>
+    <string name="onboarding_desc_1">Carry your bus pass on your phone. No more paper tickets — tap and ride with ease.</string>
+    <string name="onboarding_title_2">Real-Time Routes</string>
+    <string name="onboarding_desc_2">Track buses, plan routes, and get live updates for a seamless commute every day.</string>
+    <string name="onboarding_title_3">Instant Renewal</string>
+    <string name="onboarding_desc_3">Renew or buy new passes in seconds. Get notified before your pass expires.</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_skip">Skip</string>
+
+    <!-- ── Auth ───────────────────────────────────────────────────────────── -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Create Account</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="email_label">Email Address</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="have_account">Already have an account? </string>
+    <string name="sign_in_link">Sign In</string>
+    <string name="sign_up_link">Sign Up</string>
+    <string name="or_divider">— OR —</string>
+
+    <!-- Auth Errors -->
+    <string name="error_empty_email">Please enter your email</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_empty_name">Please enter your full name</string>
+    <string name="error_auth_failed">Authentication failed. Please try again.</string>
+    <string name="error_network">No internet connection. Please try again.</string>
+
+    <!-- ── Home ───────────────────────────────────────────────────────────── -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+    <string name="active_pass">Active Pass</string>
+    <string name="no_active_pass">No Active Pass</string>
+    <string name="expires_on">Expires on %1$s</string>
+    <string name="days_remaining">%1$d days remaining</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_buy_pass">Buy Pass</string>
+    <string name="action_renew_pass">Renew Pass</string>
+    <string name="action_view_qr">View QR</string>
+    <string name="action_routes">Routes</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="view_all">View All</string>
+    <string name="no_recent_activity">No recent activity</string>
+
+    <!-- ── Passes ─────────────────────────────────────────────────────────── -->
+    <string name="my_passes">My Passes</string>
+    <string name="no_passes">No passes yet</string>
+    <string name="no_passes_desc">Buy your first bus pass to get started!</string>
+    <string name="pass_route">Route: %1$s</string>
+    <string name="pass_valid_from">Valid From</string>
+    <string name="pass_valid_to">Valid To</string>
+    <string name="pass_type_monthly">Monthly Pass</string>
+    <string name="pass_type_weekly">Weekly Pass</string>
+    <string name="pass_type_daily">Day Pass</string>
+    <string name="pass_status_active">Active</string>
+    <string name="pass_status_expired">Expired</string>
+    <string name="pass_status_pending">Pending</string>
+    <string name="view_qr">Show QR Code</string>
+    <string name="renew">Renew</string>
+
+    <!-- ── Buy Pass ────────────────────────────────────────────────────────── -->
+    <string name="buy_pass">Buy Pass</string>
+    <string name="select_route">Select Route</string>
+    <string name="select_pass_type">Select Pass Type</string>
+    <string name="select_start_date">Start Date</string>
+    <string name="passenger_name">Passenger Name</string>
+    <string name="proceed_to_payment">Proceed to Payment</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="total_amount">Total: ₹%1$s</string>
+    <string name="payment_note">Payment gateway integration required. Add Razorpay/Stripe SDK.</string>
+    <string name="pass_purchased">Pass purchased successfully!</string>
+    <string name="error_select_route">Please select a route</string>
+    <string name="error_select_type">Please select pass type</string>
+    <string name="error_select_date">Please select start date</string>
+
+    <!-- ── QR Pass ────────────────────────────────────────────────────────── -->
+    <string name="your_bus_pass">Your Bus Pass</string>
+    <string name="scan_at_gate">Scan this code at the bus gate</string>
+    <string name="pass_id_label">Pass ID</string>
+    <string name="valid_until">Valid until</string>
+    <string name="share_qr">Share QR</string>
+    <string name="download_qr">Download</string>
+
+    <!-- ── Profile ────────────────────────────────────────────────────────── -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="personal_info">Personal Info</string>
+    <string name="account_settings">Account Settings</string>
+    <string name="member_since">Member since %1$s</string>
+    <string name="total_passes">Total Passes</string>
+    <string name="active_passes">Active Passes</string>
+
+    <!-- ── Notifications ──────────────────────────────────────────────────── -->
+    <string name="notifications">Notifications</string>
+    <string name="no_notifications">No notifications yet</string>
+    <string name="mark_all_read">Mark all as read</string>
+    <string name="notification_pass_expiry">Your pass expires in %1$d days!</string>
+    <string name="notification_pass_purchased">Pass purchased successfully</string>
+    <string name="notification_channel_name">SmartBusPass Alerts</string>
+    <string name="notification_channel_desc">Pass expiry, purchase confirmations, and transit updates</string>
+    <string name="default_notification_channel_id">smartbuspass_channel</string>
+
+    <!-- ── Settings ───────────────────────────────────────────────────────── -->
+    <string name="settings">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_mode_summary">Switch between light and dark theme</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="push_notifications_summary">Receive pass expiry and transit alerts</string>
+    <string name="expiry_reminder">Expiry Reminders</string>
+    <string name="expiry_reminder_summary">Get reminded 3 days before pass expires</string>
+    <string name="about">About</string>
+    <string name="app_version">App Version</string>
+    <string name="version_name">1.0.0</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="contact_support">Contact Support</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- ── Navigation Labels ──────────────────────────────────────────────── -->
+    <string name="nav_home">Home</string>
+    <string name="nav_passes">Passes</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- ── Google Sign-In (auto-filled by google-services plugin) ───────── -->
+    <!-- IMPORTANT: This value is replaced automatically when you add the real google-services.json -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+
+    <!-- ── Common ─────────────────────────────────────────────────────────── -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="ok">OK</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="success">Success</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="content_description_avatar">User avatar</string>
+    <string name="content_description_qr">QR Code</string>
+    <string name="content_description_bus">Bus icon</string>
+
+</resources>
